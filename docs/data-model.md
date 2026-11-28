@@ -5,9 +5,9 @@
 
 | Column | Type | Description |
 |----------|-----------|-----------|
-| customer_id | STRING | Customer ID (PK)|
+| customer_id | STRING | Customer ID (PK) |
 | customer_unique_id | STRING | Unique Customer ID of this table |
-| customer_zip_code_prefix | STRING | Zip Code prefix of customer address (FK - Geolocation.geolocation_zip_code_prefix)|
+| customer_zip_code_prefix | STRING | Zip Code prefix of customer address (FK - Geolocation.geolocation_zip_code_prefix) |
 | customer_city | STRING | City Name |
 | customer_state | STRING | State Name |
 
@@ -26,7 +26,7 @@
 
 | Column | Type | Description |
 |----------|-----------|-----------|
-| order_id | STRING | Unique Order ID (PK)|
+| order_id | STRING | Unique Order ID (PK) |
 | customer_id | STRING | Customer ID (FK - Customer_dataset.customer_id) |
 | order_status | STRING | Status of order |
 | order_purchase_timestamp | TIMESTAMP | Timestamp when order was purchased |
@@ -39,7 +39,7 @@
 
 | Column | Type | Description |
 |----------|-----------|-----------|
-| order_id | STRING | Unique Order ID (FK - orders_dataset.order_id)|
+| order_id | STRING | Unique Order ID (FK - orders_dataset.order_id) |
 | order_item_id | STRING | Customer ID (PK) |
 | product_id | STRING | Product ID (FK - products_dataset.product_id) |
 | seller_id | STRING | Seller ID (FK - sellers_dataset.seller_id) |
@@ -51,7 +51,7 @@
 
 | Column | Type | Description |
 |----------|-----------|-----------|
-| order_id | STRING | Unique Order ID (FK - orders_dataset.order_id)|
+| order_id | STRING | Unique Order ID (FK - orders_dataset.order_id) |
 | payment_sequential | INT | Sequence number of Payment |
 | payment_type | STRING | How payment was made |
 | payment_installments | INT | Number of Installments |
@@ -62,18 +62,6 @@
 | Column | Type | Description |
 |----------|-----------|-----------|
 | review_id | STRING | Unique Review ID |
-| order_id | STRING | Unique Order ID (FK - orders_dataset.order_id)|
-| review_score | INT | Sequence number of Payment |
-| review_comment_title | STRING | Title of the review |
-| review_comment_message | STRING | Review message |
-| review_creation_date | TIMESTAMP | Timestamp of the review creation |
-| review_answer_timestamp | TIMESTAMP | Timestamp of the review response creation |
-
-## Order Reviews Dataset
-
-| Column | Type | Description |
-|----------|-----------|-----------|
-| review_id | STRING | Unique Review ID (PK) |
 | order_id | STRING | Unique Order ID (FK - orders_dataset.order_id) |
 | review_score | INT | Sequence number of Payment |
 | review_comment_title | STRING | Title of the review |
@@ -110,5 +98,5 @@
 | Column | Type | Description |
 |----------|-----------|-----------|
 | product_category_name | STRING | Product Catagory Name |
-| product_category_name_english | STRING | Product Catagory Name in English|
+| product_category_name_english | STRING | Product Catagory Name in English |
 
