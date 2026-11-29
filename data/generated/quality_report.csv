@@ -1,0 +1,6 @@
+rule_name,severity,failures,status
+OrderID Not Null,Critical,0,PASS
+OrderID Unique,Critical,5,FAIL
+CustomerID Not Null,Critical,50,FAIL
+Order Date Not Future,High,20,FAIL
+Order Status Valid,Medium,20,FAIL
